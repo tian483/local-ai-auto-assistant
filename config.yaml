@@ -1,0 +1,12 @@
+# LLM backend configuration
+# Choose one of the supported providers: anthropic, openai-compatible, ollama
+backend: ollama
+
+# Model name passed to the selected backend
+model: local-assistant
+
+# System prompt used for reply generation
+system_prompt: "You are a helpful local assistant. Give clear, concise replies in the user's language. If you do not know something, say so honestly."
+
+# Maximum tokens for a generated reply
+max_tokens: 256
